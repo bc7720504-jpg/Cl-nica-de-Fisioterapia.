@@ -1,0 +1,33 @@
+.menu-lateral {
+  width: 220px;
+  min-height: calc(100vh - 70px);
+  background-color: #ccfbf1;
+  padding: 20px;
+  border-right: 1px solid #99f6e4;
+}
+
+.menu-lateral h2 {
+  color: #0f766e;
+  font-size: 20px;
+  margin-top: 0;
+}
+
+.menu-lateral ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-lateral li {
+  margin-bottom: 15px;
+}
+
+.menu-lateral a {
+  text-decoration: none;
+  color: #1e293b;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.menu-lateral a:hover {
+  color: #0f766e;
+}

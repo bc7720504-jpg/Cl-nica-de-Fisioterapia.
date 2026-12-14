@@ -1,0 +1,36 @@
+.pagina-login {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0fdfa;
+  padding: 20px;
+}
+
+.formulario-login {
+  background-color: white;
+  width: 100%;
+  max-width: 400px;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.formulario-login h1 {
+  color: #0f766e;
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.formulario-login h2 {
+  font-size: 16px;
+  color: #64748b;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.formulario-login .botao {
+  width: 100%;
+  margin: 12px 0 0;
+}
